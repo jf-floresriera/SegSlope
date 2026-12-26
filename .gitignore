@@ -9,4 +9,4 @@ analysis/data.xlsx
 analysis/*.json
 analysis/*.npz
 analysis/figures/
-*.png
+analysis/**/*.png

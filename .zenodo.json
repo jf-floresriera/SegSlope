@@ -10,5 +10,12 @@
       "orcid": "0000-0002-8167-4212"
     }
   ],
-  "keywords": ["hyperspectral reflectance", "segmented regression", "dynamic programming", "principal component analysis", "PERMANOVA"]
+  "keywords": [
+    "hyperspectral reflectance",
+    "segmented regression",
+    "dynamic programming",
+    "principal component analysis",
+    "PERMANOVA"
+  ],
+  "license": "MIT"
 }
