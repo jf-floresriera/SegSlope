@@ -1,0 +1,7 @@
+build*/
+*.o
+.DS_Store
+.Rhistory
+.RData
+__pycache__/
+results/
