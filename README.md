@@ -17,7 +17,9 @@ cmake --build build -j
 ctest --test-dir build --output-on-failure
 ```
 
-`SEGSLOPE_NATIVE=ON` uses every instruction of the local processor. Leave it `OFF` for binaries that will run on other machines.
+`SEGSLOPE_NATIVE=ON` uses every instruction of the local processor. Leave it `OFF` for binaries that will run on other machines. It has no effect with Visual Studio.
+
+With Visual Studio, build with `cmake --build build --config Release`; the program is then `build\Release\segslope.exe`.
 
 ## Command line
 

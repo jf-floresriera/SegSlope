@@ -29,7 +29,7 @@ Band credible_band(const Matrix& S, int draws, double level, Exec ex) {
         for (std::size_t g = 0; g < G; ++g) Z(u, g) = out.sd[g] > 0 ? Z(u, g) * rn / out.sd[g] : 0.0;
 
     // Draws are taken in chunks and wavelengths in blocks, so that Z's block stays in cache.
-    constexpr std::size_t chunk = 64, block = 256;
+    static constexpr std::size_t chunk = 64, block = 256;
     std::vector<double> dmax(static_cast<std::size_t>(draws), 0.0);
     parallel_for((dmax.size() + chunk - 1) / chunk, ex.threads, [&](std::size_t t) {
         const std::size_t lo = t * chunk, hi = std::min(lo + chunk, dmax.size());

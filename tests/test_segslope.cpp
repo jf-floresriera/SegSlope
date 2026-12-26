@@ -1,6 +1,7 @@
 #include <cmath>
 #include <cstdio>
 #include <random>
+#include <tuple>
 #include "../src/internal.hpp"
 using namespace segslope;
 static int fails = 0;
