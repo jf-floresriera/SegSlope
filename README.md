@@ -27,7 +27,7 @@
 
 <a id="idea"></a>
 
-## 💡 Idea
+##  Idea
 
 A leaf spectrum has thousands of correlated wavelengths, but an experiment has a few dozen plants. SegSlope describes the **shape** of the spectrum with a few slopes and then analyzes the experimental design on them.
 
@@ -45,7 +45,7 @@ Results depend on the seed, not on the number of threads.
 
 <a id="motion"></a>
 
-## 🎬 In motion
+##  In motion
 
 Drawn from the output of SegSlope on the [example data](#example).
 
@@ -82,7 +82,7 @@ Drawn from the output of SegSlope on the [example data](#example).
 
 <a id="build"></a>
 
-## 🛠️ Build
+##  Build
 
 ```bash
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DSEGSLOPE_NATIVE=ON
@@ -96,7 +96,7 @@ With Visual Studio, build with `cmake --build build --config Release`; the progr
 
 <a id="usage"></a>
 
-## ⌨️ Usage
+## Usage
 
 ### Command line
 
@@ -135,7 +135,7 @@ Permanova res = permanova(scores, design);
 
 <a id="example"></a>
 
-## 🥔 Example
+##  Example
 
 Leaf spectra (350–2500 nm) of 48 diploid potato plants: 4 nitrogen doses × 2 water regimes × 6 replicates. The data are in [Modeling_SpectralSignatures](https://github.com/JorgeJola/Modeling_SpectralSignatures); save the sheet as CSV to use it here.
 
@@ -156,7 +156,7 @@ To redraw the animations: `python docs/make_animations.py data.csv results`.
 
 <a id="python"></a>
 
-## 🐍 Python analysis
+##  Python analysis
 
 The folder [`analysis`](analysis) has the Python scripts of the original analysis and the steps to run them.
 
@@ -170,14 +170,14 @@ docs/             animations and the script that draws them
 
 <a id="limits"></a>
 
-## ⚠️ Limits of version 0.1
+##  Limits of version 0.1
 
 - PERMANOVA requires a balanced two-factor design with replication; other designs are rejected.
 - The restricted test of a main effect is exact when the factor has no effect at any level of the other factor. The interaction test is approximate.
 
 <a id="cite"></a>
 
-## 📌 Cite
+##  Cite
 
 > Flores-Riera, J. E. (2026). *SegSlope: feature extraction from spectra by optimal segmented regression* (version 0.1.0) [Software]. https://github.com/jf-floresriera/SegSlope
 
