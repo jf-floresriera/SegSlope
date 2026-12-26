@@ -5,3 +5,8 @@ build*/
 .RData
 __pycache__/
 results/
+analysis/data.xlsx
+analysis/*.json
+analysis/*.npz
+analysis/figures/
+*.png

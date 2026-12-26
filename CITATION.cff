@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "SegSlope: feature extraction from spectra by optimal segmented regression"
+version: 0.1.0
+authors:
+  - family-names: Flores-Riera
+    given-names: Jesús Enrique
+    orcid: "https://orcid.org/0000-0002-8167-4212"
+    affiliation: Universidad Nacional de Colombia
+repository-code: "https://github.com/jf-floresriera/SegSlope"
+keywords:
+  - hyperspectral reflectance
+  - segmented regression
+  - dynamic programming
+  - principal component analysis
+  - PERMANOVA

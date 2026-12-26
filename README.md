@@ -56,6 +56,14 @@ Matrix scores = fit.transform(slopes, pa.retained);
 Permanova res = permanova(scores, design);
 ```
 
+## Python analysis
+
+The folder [`analysis`](analysis) has the Python scripts of the original analysis and the steps to run them.
+
+## Citation
+
+See [`CITATION.cff`](CITATION.cff), or use "Cite this repository" on GitHub.
+
 ## Limits of version 0.1
 
 - PERMANOVA requires a balanced two-factor design with replication; other designs are rejected.
